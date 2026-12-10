@@ -1,0 +1,26 @@
+{
+    "name": "com.mgs.eventsystem",
+    "version": "1.0.0",
+    "displayName": "Event System",
+    "description": "Custom extensions for Unity Event System",
+    "unity": "6.3",
+    "dependencies": {
+        "com.unity.ugui": "2.0.0"
+    },
+    "keywords": [
+        "event",
+        "system"
+    ],
+    "author": {
+        "name": "Mogoson",
+        "email": "mogoson@outlook.com",
+        "url": "https://github.com/mogoson"
+    },
+    "samples": [
+        {
+            "displayName": "Sample",
+            "description": "Sample for raycaster and event listeners",
+            "path": "Samples~/Sample"
+        }
+    ]
+}

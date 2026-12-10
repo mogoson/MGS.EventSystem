@@ -1,0 +1,16 @@
+{
+    "name": "MGS.EventSystem.Sample",
+    "rootNamespace": "MGS.EventSystem.Sample",
+    "references": [
+        "GUID:cea4401912768cd43a69d742d4642e91"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
