@@ -3,7 +3,7 @@
     "version": "1.0.0",
     "displayName": "Event System",
     "description": "Custom extensions for Unity Event System",
-    "unity": "6.3",
+    "unity": "2021.3",
     "dependencies": {
         "com.unity.ugui": "2.0.0"
     },
