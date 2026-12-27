@@ -10,6 +10,7 @@
  *  Description  :  Initial development version.
  *************************************************************************/
 
+#if UNITY_2022_3_OR_NEWER
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -31,3 +32,4 @@ namespace MGS.EventSystem
         }
     }
 }
+#endif

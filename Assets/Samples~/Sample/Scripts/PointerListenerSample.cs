@@ -56,7 +56,7 @@ namespace MGS.EventSystem.Sample
 
         private void OnPointerClick(PointerEventData eventData)
         {
-            Debug.Log($"OnPointerClick {name}");
+            Debug.Log($"OnPointerClick {eventData.clickCount} {name}");
         }
 
         private void OnDestroy()
